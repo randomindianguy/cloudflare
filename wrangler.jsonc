@@ -1,0 +1,7 @@
+{
+  "name": "cloudflare-pm",
+  "compatibility_date": "2026-03-11",
+  "assets": {
+    "not_found_handling": "single-page-application"
+  }
+}
