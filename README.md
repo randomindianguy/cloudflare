@@ -1,7 +1,7 @@
 # Rethinking Cloudflare's Developer Onboarding
 An interactive product strategy analysis arguing that Cloudflare's developer platform needs opinionated defaults, not more primitives.
 
-View Live: 
+[View Live]([url](https://cloudflare-pm.sidharth-rama.workers.dev/))
 
 ## The Argument
 Cloudflare's developer platform has 15+ primitives — Workers, Durable Objects, R2, D1, KV, Queues, Workflows, Containers, Workers AI, and more. Each is excellent. Together, they're overwhelming for new developers.
